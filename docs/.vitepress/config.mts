@@ -12,10 +12,10 @@ const sidebar = [
     { text: '广州民生与殡葬减免', link: '/guangzhou' }
   ] },
   { text: '法律 · 案例与期限', items: [
-    { text: '宪法与民事权益', link: '/law' },
-    { text: '合同、侵权与婚姻继承', link: '/civil' },
-    { text: '行政处罚、复议与诉讼', link: '/admin-law' },
-    { text: '劳动合同与试用期', link: '/labor' }
+    { text: '法理、宪法、刑法与权益', link: '/law' },
+    { text: '民法典：物权、合同与继承', link: '/civil' },
+    { text: '行政法：处罚、强制与复议', link: '/admin-law' },
+    { text: '劳动法与劳动合同', link: '/labor' }
   ] },
   { text: '综合 · 理论与常识', items: [
     { text: '马哲与中国特色社会主义', link: '/theory' },
@@ -26,7 +26,7 @@ const sidebar = [
   ] },
   { text: '自测 · 原创练习', items: [
     { text: '专题练习四十题', link: '/practice' },
-    { text: '综合自测二十四题', link: '/quiz' }
+    { text: '综合自测三十六题', link: '/quiz' }
   ] },
   { text: '业务 · 岗位实务', items: [
     { text: '殡葬法规与广州祭扫', link: '/rules' },
