@@ -35,6 +35,10 @@ const sidebar = [
     { text: '地方时政：广东战略与产业协同', link: '/guangdong' },
     { text: '地方时政：广州民生与治理机制', link: '/guangzhou' }
   ] },
+  { text: '基层治理与实务（补充）', items: [
+    { text: '基层社会治理：综治、调解与信访', link: '/governance' },
+    { text: '应急处置、实务写作与办公常识', link: '/emergency-office' }
+  ] },
   { text: '原创自测', items: [
     { text: '专题互动练习四十题', link: '/practice' },
     { text: '综合单选三十六题', link: '/quiz' }
@@ -83,8 +87,8 @@ export default defineConfig({
       { text: '文史经管', items: [...sidebar[3].items, ...sidebar[4].items] },
       { text: '地理科技', items: sidebar[5].items },
       { text: '法律专题', items: sidebar[6].items },
-      { text: '时政热点', items: sidebar[7].items },
-      { text: '原创自测', items: sidebar[8].items }
+      { text: '时政与治理', items: [...sidebar[7].items, ...sidebar[8].items] },
+      { text: '原创自测', items: sidebar[9].items }
     ],
     sidebar,
     outline: { label: '本页目录', level: 2 },

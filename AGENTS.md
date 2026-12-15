@@ -13,6 +13,7 @@ Keep the public site in Simplified Chinese and this guide bilingual. Edit the ho
 - 地理与科技 / Geography and technology — `geography.md`, `technology.md`
 - 法律专题 / Law — `constitution.md`, `criminal.md`, `civil.md`, `admin-law.md`, `labor.md`
 - 时政热点 / Current affairs — `national.md`, `guangdong.md`, `guangzhou.md`
+- 基层治理与实务 / Grassroots governance and emergency practice — `governance.md`, `emergency-office.md`
 - 原创自测 / Practice and quizzes — `practice.md`, `quiz.md`
 
 ## 内容核验 / Editorial Checks
