@@ -1,50 +1,50 @@
 import { defineConfig } from 'vitepress'
 
 const sidebar = [
-  { text: '备考指南', items: [
-    { text: '公基复习地图', link: '/study' },
-    { text: '岗位公告与报考核对', link: '/notice' },
-    { text: '七天安排与考前复盘', link: '/plan' }
+  { text: '导览', items: [
+    { text: '公共基础知识地图', link: '/study' },
+    { text: '七天梳理与复盘', link: '/plan' }
   ] },
-  { text: '时政 · 国家与地方', items: [
-    { text: '国家会议与年度政策', link: '/national' },
-    { text: '广东战略与产业协同', link: '/guangdong' },
-    { text: '广州民生与殡葬减免', link: '/guangzhou' }
+  { text: '第一部分 · 政治', items: [
+    { text: '政治：马哲、毛概、中特与党史', link: '/politics' }
   ] },
-  { text: '法律 · 案例与期限', items: [
-    { text: '法理、宪法、刑法与权益', link: '/law' },
-    { text: '民法典：物权、合同与继承', link: '/civil' },
-    { text: '行政法：处罚、强制与复议', link: '/admin-law' },
-    { text: '劳动法与劳动合同', link: '/labor' }
+  { text: '第二部分 · 公文', items: [
+    { text: '公文：概述、文种、格式与处理', link: '/writing' }
   ] },
-  { text: '综合 · 理论与常识', items: [
-    { text: '马哲与中国特色社会主义', link: '/theory' },
-    { text: '发展规划与经济常识', link: '/policy' },
-    { text: '行政管理与职业道德', link: '/management' },
-    { text: '公文处理与材料写作', link: '/writing' },
-    { text: '党史、人文、科技与地理', link: '/quick' }
+  { text: '第三部分 · 历史人文', items: [
+    { text: '中国古代史与近现代史', link: '/history' },
+    { text: '人文常识：思想、史学、文学与民俗', link: '/humanities' }
   ] },
-  { text: '自测 · 原创练习', items: [
-    { text: '专题练习四十题', link: '/practice' },
-    { text: '综合自测三十六题', link: '/quiz' }
+  { text: '第四部分 · 经济管理', items: [
+    { text: '经济：政经、市场经济、微观与宏观', link: '/economy' },
+    { text: '管理：管理学、行政管理与公共管理', link: '/management' }
   ] },
-  { text: '业务 · 岗位实务', items: [
-    { text: '殡葬法规与广州祭扫', link: '/rules' },
-    { text: '骨灰寄存服务规范', link: '/standard' },
-    { text: '骨灰管护与交接', link: '/care' },
-    { text: '安全保障与秩序引导', link: '/safety' }
+  { text: '第五部分 · 地理科技', items: [
+    { text: '地理：常见天体、地球概述与中国地理', link: '/geography' },
+    { text: '科技：理化、人体能源与大国重器', link: '/technology' }
   ] },
-  { text: '面试 · 结构化训练', items: [
-    { text: '岗位认知与沟通', link: '/interview' },
-    { text: '情境应对与追问', link: '/cases' },
-    { text: '整套模拟与自评', link: '/mock' }
+  { text: '第六部分 · 法律', items: [
+    { text: '第一章 宪法（含法理基础）', link: '/constitution' },
+    { text: '第二章 刑法（含修十一重点）', link: '/criminal' },
+    { text: '第三章 民法（民法典七编）', link: '/civil' },
+    { text: '第四章 行政法（含新行政复议法）', link: '/admin-law' },
+    { text: '补充：劳动法与劳动合同', link: '/labor' }
+  ] },
+  { text: '时政热点', items: [
+    { text: '国家时政：重要会议与年度政策', link: '/national' },
+    { text: '地方时政：广东战略与产业协同', link: '/guangdong' },
+    { text: '地方时政：广州民生与治理机制', link: '/guangzhou' }
+  ] },
+  { text: '原创自测', items: [
+    { text: '专题互动练习四十题', link: '/practice' },
+    { text: '综合单选三十六题', link: '/quiz' }
   ] }
 ]
 
 export default defineConfig({
   lang: 'zh-CN',
-  title: '福山公墓备考笔记',
-  description: '广州市银河烈士陵园管理处普通辅助岗公共基础知识与结构化面试复习资料',
+  title: '公共基础知识',
+  description: '公共基础知识系统梳理与自测笔记：按政治、公文、历史人文、经济管理、地理科技、法律六大部分编排，保留时政热点与原创练习',
   appearance: true,
   // 默认主题中尚未提供翻译选项的无障碍标签。
   markdown: {
@@ -76,9 +76,16 @@ export default defineConfig({
     }]
   },
   themeConfig: {
-    nav: [{ text: '首页', link: '/' }, ...sidebar.map(group => ({
-      text: group.text.split(' · ')[0], items: group.items
-    }))],
+    nav: [
+      { text: '首页', link: '/' },
+      { text: '导览', items: sidebar[0].items },
+      { text: '政治与公文', items: [...sidebar[1].items, ...sidebar[2].items] },
+      { text: '文史经管', items: [...sidebar[3].items, ...sidebar[4].items] },
+      { text: '地理科技', items: sidebar[5].items },
+      { text: '法律专题', items: sidebar[6].items },
+      { text: '时政热点', items: sidebar[7].items },
+      { text: '原创自测', items: sidebar[8].items }
+    ],
     sidebar,
     outline: { label: '本页目录', level: 2 },
     docFooter: { prev: '上一篇', next: '下一篇' },
@@ -91,7 +98,7 @@ export default defineConfig({
     navMenuLabel: '主导航',
     mobileMenuLabel: '菜单',
     extraMenuLabel: '更多选项',
-    notFound: { title: '页面不存在', quote: '请从首页重新选择复习章节。', linkLabel: '回到首页', linkText: '回到首页' },
+    notFound: { title: '页面不存在', quote: '请从首页重新选择学习章节。', linkLabel: '回到首页', linkText: '回到首页' },
     search: {
       provider: 'local',
       options: {
@@ -107,6 +114,6 @@ export default defineConfig({
         }
       }
     },
-    footer: { message: '个人复习笔记 · 非招聘单位指定资料' }
+    footer: { message: '公共基础知识个人学习笔记 · 仅供复习参考' }
   }
 })
